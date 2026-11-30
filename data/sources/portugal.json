@@ -1,11 +1,11 @@
 {
   "name": "Portugal",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "vat": 0.23,
   "fuel": {
-    "petrol95": 1.88,
-    "diesel": 2.069,
-    "source": "DGEG daily national average (includes standard station discounts), 2026-11-22"
+    "petrol95": 1.848,
+    "diesel": 2.031,
+    "source": "DGEG daily national average (includes standard station discounts), 2026-11-29"
   },
   "electricity": {
     "simple": 0.1654,

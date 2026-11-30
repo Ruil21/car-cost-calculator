@@ -1,15 +1,15 @@
 {
   "pt": {
     "name": "Portugal",
-    "updated": "2026-11-23",
+    "updated": "2026-11-30",
     "sources": [
-      "DGEG daily national average (includes standard station discounts), 2026-11-22",
+      "DGEG daily national average (includes standard station discounts), 2026-11-29",
       "ERSE regulated tariff BTN 2026 (before VAT) plus 1 Oct 2026 energy update (assumed same for all periods)",
       "ERSE regulated tariff, contracted power in EUR/day before VAT (VAT rate on this term may differ for small contracts)",
       "Estimates: midpoint of typical AC range 0.30-0.45; DC fast median 0.65 (Eleport, Feb 2026). Varies a lot by operator"
     ],
-    "petrol": 1.88,
-    "diesel": 2.069,
+    "petrol": 1.848,
+    "diesel": 2.031,
     "home": 0.21,
     "offPeak": 0.14,
     "ac": 0.38,
